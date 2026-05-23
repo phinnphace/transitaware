@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Pixi local environment
+.pixi/
+
+# local screenshots / board exports
+Screenshot*.png
+board-map-*.png
+board-map-*.jpg
+*.psd
+*.ai
+
+# optional local design exports
+homebase.png
+roundtrip.png
